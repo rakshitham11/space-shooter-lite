@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101820;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* App */
+
+.app {
+  width: 700px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+/* Header */
+
+.header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.header p {
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+/* Score Board */
+
+.score-board {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.score-board div {
+  text-align: center;
+}
+
+.score-board h2 {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.score-board h1 {
+  color: cyan;
+  font-size: 45px;
+}
+
+/* Game Board */
+
+.game-board {
+  position: relative;
+  width: 700px;
+  height: 420px;
+  background: linear-gradient(#020617, #111827);
+  border: 3px solid white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Enemy */
+
+.enemy {
+  position: absolute;
+  transform: translateX(-50%);
+  font-size: 55px;
+  transition: top 0.2s linear;
+}
+
+/* Spaceship */
+
+.spaceship {
+  position: absolute;
+  bottom: 20px;
+  transform: translateX(-50%);
+  font-size: 55px;
+  transition: left 0.2s ease;
+}
+
+/* Laser */
+
+.laser {
+  position: absolute;
+  transform: translateX(-50%);
+  font-size: 30px;
+  transition: bottom 0.04s linear;
+  z-index: 5;
+}
+
+/* Controls */
+
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  margin: 10px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+}
+
+/* End Game Button */
+
+.end-game {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.end-game:hover {
+  background: darkred;
+}
+
+/* Game Over */
+
+.game-over {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.9);
+  padding: 30px;
+  border-radius: 12px;
+  border: 2px solid white;
+  text-align: center;
+  z-index: 100;
+}
+
+.game-over h2 {
+  color: red;
+  margin-bottom: 15px;
+}
+
+.game-over button {
+  padding: 10px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: limegreen;
+  color: white;
+}
+
+.game-over button:hover {
+  background: green;
+}
